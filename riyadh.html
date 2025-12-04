@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقع الرياض</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    /* شريط القوائم */
+    nav {
+      background-color: #1A3D6C;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      margin: 0 10px;
+      border-radius: 5px;
+    }
+    nav a:hover {
+      background-color: #5B7F99;
+    }
+
+    /* الصفحة الرئيسية */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      background-image: url('https://i.imgur.com/eCaTYZb_d.png'); /* الخلفية المطلوبة */
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    }
+    .hero h1 {
+      font-size: 80px;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 24px;
+    }
+    .btn {
+      background-color: transparent;
+      border: 2px solid white;
+      color: white;
+      font-size: 18px;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 20px;
+    }
+    .btn:hover {
+      background-color: white;
+      color: black;
+    }
+
+    /* صفحة تواصل معنا */
+    #contact {
+      background-color: #1A3D6C;
+      color: white;
+      padding: 50px;
+      text-align: center;
+    }
+
+    #contact form {
+      background-color: #A3D9B2;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    #contact form input, #contact form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    /* صفحة طبيعة الرياض */
+    #nature {
+      background-color: #A3D9B2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* قسم الفيديو */
+    iframe {
+      width: 100%;
+      height: 500px;
+      border: none;
+    }
+
+    .text-section {
+      background-color: #1A3D6C;
+      color: white;
+      padding: 20px;
+      text-align: justify;
+    }
+
+    .image-gallery {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+    .image-gallery img {
+      width: 30%;
+      border-radius: 10px;
+    }
+
+    h1, p {
+      margin: 0 0 20px 0;
+    }
+
+    /* صفحة الحيوانات والطيور */
+    #animals {
+      background-color: #A3D9B2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .image-gallery {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+    .image-gallery img {
+      width: 30%;
+      border-radius: 10px;
+    }
+
+    /* صفحة المحميات الطبيعية */
+    #nature-reserves {
+      background-color: #A3D9B2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* صفحة الموقع الجغرافي */
+    #geolocation {
+      background-color: #A3D9B2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- الصفحة الأولى مع زر "انقر هنا" -->
+  <div class="hero">
+    <h1>RIYADH الرياض</h1>
+    <p>اكتشف الرياض بعيون تقنية مبتكرة!</p>
+    <a href="#main-page" class="btn">انقر هنا</a>
+  </div>
+
+  <!-- الصفحة الرئيسية بعد الضغط على زر "انقر هنا" -->
+  <div id="main-page" style="background-color: #1A3D6C; color: white; padding: 20px; text-align: center;">
+    <!-- شريط القوائم -->
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#nature">طبيعة الرياض</a>
+      <a href="#animals">الحيوانات والطيور</a>
+      <a href="#nature-reserves">المحميات الطبيعية</a>
+      <a href="#geolocation">الموقع الجغرافي</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <!-- فيديو وترحيب -->
+    <div class="video-section">
+      <h1>مرحبًا بك في الرياض</h1>
+      <p>قلب المملكة النابض بالحياة.. حيث يلتقي التاريخ العربي العريق بالطبيعة الخلابة، وتتناغم الحدائق والمساحات الخضراء مع صحراء نجد المتسامية.</p>
+      <iframe src="https://www.youtube.com/embed/7z3TKVvHAvI?si=SvGQEghBM4bYt6cp" title="مقطع الفيديو" width="100%" height="500" allowfullscreen></iframe>
+    </div>
+
+    <!-- نص عن الرياض -->
+    <div class="text-section">
+      <p>مرحبًا بك في الرياض... قلب المملكة النابض بالحياة، حيث يلتقي التاريخ العربي العريق بالطبيعة الخلابة، وتتناغم الحدائق والمساحات الخضراء مع صحراء نجد المتسامية.</p>
+    </div>
+  </div>
+
+  <!-- صفحة تواصل معنا -->
+  <div id="contact">
+    <h1>تواصل معنا</h1>
+    <form action="#" method="post">
+      <input type="text" name="name" placeholder="الاسم" required>
+      <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+      <textarea name="message" placeholder="الرسالة/الاقتراح" rows="5" required></textarea>
+      <button type="submit">إرسال</button>
+    </form>
+  </div>
+
+  <!-- صفحة طبيعة الرياض -->
+  <div id="nature">
+    <!-- شريط القوائم -->
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#nature">طبيعة الرياض</a>
+      <a href="#animals">الحيوانات والطيور</a>
+      <a href="#nature-reserves">المحميات الطبيعية</a>
+      <a href="#geolocation">الموقع الجغرافي</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <!-- النص الخاص بطبيعة الرياض -->
+    <div class="text-section">
+      <h1>طبيعة الرياض</h1>
+      <p>رغم زحمة المدينة وتطورها، تحتفظ الرياض بطبيعة خلابة — من صخور طويق وهضاب نجد إلى وادي حنيفة الأخضر. وادي حنيفة هو واحد من أكبر وأهم الوديان في الرياض، يمتد لأكثر من 80 كيلومتر، ويجمع بين المياه الجارية، المساحات الخضراء، ومناطق للتنزه والهدوء.</p>
+    </div>
+
+    <!-- معرض الصور -->
+    <div class="image-gallery">
+      <img src="https://i.imgur.com/cfzVFoX_d.png?maxwidth=900&fidelity=high" alt="صورة طبيعة الرياض 1">
+      <img src="https://i.imgur.com/7VJQ10t.jpeg" alt="صورة طبيعة الرياض 2">
+      <img src="https://i.imgur.com/cgZtLdv.jpeg" alt="صورة طبيعة الرياض 3">
+      <img src="https://i.imgur.com/R4nYvlf.jpeg" alt="صورة طبيعة الرياض 4">
+    </div>
+  </div>
+
+  <!-- صفحة الحيوانات والطيور -->
+  <div id="animals">
+    <!-- شريط القوائم -->
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#nature">طبيعة الرياض</a>
+      <a href="#animals">الحيوانات والطيور</a>
+      <a href="#nature-reserves">المحميات الطبيعية</a>
+      <a href="#geolocation">الموقع الجغرافي</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <!-- النص الخاص بالحيوانات والطيور -->
+    <div class="text-section">
+      <h1>الحيوانات والطيور في الرياض</h1>
+      <p>على الرغم من تطور الرياض وتحولها إلى مدينة عصرية، تحتضن مناطقها الطبيعية والحدائق والمحميات تنوعًا غنيًا من الحيوانات والطيور. في هذه المساحات يمكن للزائر رؤية أنواع برية محلية وطيور مهاجرة، ما يجعل الرياض ليست فقط مركزًا حضريًا، بل موطنًا للحياة الفطرية.</p>
+    </div>
+
+    <!-- معرض صور الحيوانات والطيور -->
+    <div class="image-gallery">
+      <div>
+        <h2>أشهر الحيوانات في الرياض ومحيطاتها:</h2>
+        <img src="https://i.imgur.com/k4IcrjT_d.png?maxwidth=900&fidelity=high" alt="الغزال الجبلي">
+        <p>الغزال الجبلي</p>
+        <img src="https://i.imgur.com/k4IcrjT_d.png?maxwidth=900&fidelity=high" alt="الوعل الجبلي">
+        <p>الوعل الجبلي</p>
+        <img src="https://i.imgur.com/9fON19C.jpeg" alt="الثعالب">
+        <p>الثعالب</p>
+        <img src="https://i.imgur.com/nSIeoH1_d.png?maxwidth=540&fidelity=high" alt="السحالي">
+        <p>السحالي</p>
+      </div>
+      <div>
+        <h2>أشهر الطيور في الرياض ومحيطاتها:</h2>
+        <img src="https://i.imgur.com/FpH49um_d.png?maxwidth=800&fidelity=high" alt="الحمام العربي">
+        <p>الحمام العربي</p>
+        <img src="https://i.imgur.com/L6crWLP_d.png?maxwidth=1280&fidelity=high" alt="العصافير المغردة">
+        <p>العصافير المغردة</p>
+        <img src="https://i.imgur.com/50UMyi5_d.png?maxwidth=1024&fidelity=high" alt="الصقور">
+        <p>الصقور</p>
+        <img src="https://i.imgur.com/F2dcta8.jpeg" alt="البلبل">
+        <p>البلبل</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- صفحة المحميات الطبيعية -->
+  <div id="nature-reserves">
+    <!-- شريط القوائم -->
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#nature">طبيعة الرياض</a>
+      <a href="#animals">الحيوانات والطيور</a>
+      <a href="#nature-reserves">المحميات الطبيعية</a>
+      <a href="#geolocation">الموقع الجغرافي</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <!-- النص الخاص بالمحميات الطبيعية -->
+    <div class="text-section">
+      <h1>المحميات الطبيعية</h1>
+      <p>من أجل الحفاظ على التنوع البيولوجي في المملكة، أنشئت محميات طبيعية حول الرياض وغيرها. من هذه المحميات: محمية الملك خالد الملكية (الثمامة) التي تُعد منطقة طبيعية مهمة في شمال شرق الرياض. هذه المحميات توفر بيئة آمنة للحيوان والطيور البرّية، وتساعد في الحفاظ على التراث الطبيعي والبيئي لعاصمتنا.</p>
+    </div>
+
+    <!-- الفيديو المرفق -->
+    <div>
+      <iframe src="https://www.youtube.com/embed/C2p-BzEt1xU?si=24pZn3HixKGd0oYE" title="مقطع الفيديو" width="100%" height="500" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- صفحة الموقع الجغرافي -->
+  <div id="geolocation">
+    <!-- شريط القوائم -->
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#nature">طبيعة الرياض</a>
+      <a href="#animals">الحيوانات والطيور</a>
+      <a href="#nature-reserves">المحميات الطبيعية</a>
+      <a href="#geolocation">الموقع الجغرافي</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <!-- النص الخاص بالموقع الجغرافي -->
+    <div class="text-section">
+      <h1>الموقع الجغرافي</h1>
+      <p>تقع الرياض في قلب المملكة العربية السعودية، في هضبة نجد، ما يجعلها نقطة وصل بين مختلف المناطق. موقعها الاستراتيجي جعلها عاصمة تجمع بين التاريخ، التراث، التطور، والطبيعة.</p>
+    </div>
+
+    <!-- الصورة المرفقة -->
+    <div>
+      <img src="https://i.imgur.com/NcH7Lxh_d.png?maxwidth=1136&fidelity=high" alt="خريطة الرياض" style="width:100%; border-radius: 10px;">
+    </div>
+  </div>
+
+</body>
+</html>
